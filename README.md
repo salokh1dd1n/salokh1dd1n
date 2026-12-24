@@ -1,16 +1,42 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**salokh1dd1n/salokh1dd1n** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# 👋 Hey, I'm Salokhiddin
 
-Here are some ideas to get you started:
+### 💻 Developer · Creator · Curious Mind
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🚀 Building ideas into real-world projects
+
+---
+
+![Profile Views](https://komarev.com/ghpvc/?username=YOUR_USERNAME&color=blueviolet&style=flat-square)
+
+</div>
+
+## 🌌 About Me
+
+- 🌱 Currently learning **YOUR_CURRENT_TECH**
+- 🔭 Building **YOUR_PROJECT**
+- ⚡ I love solving problems with code
+- 🎯 My goal is to build useful things
+
+## 🛠️ My Tech Stack
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+
+## 🎮 Developer Console
+
+```text
+> whoami
+YOUR_NAME
+
+> current_status
+Building and learning
+
+> mission
+Turn ideas into code.
+
+> motto
+Ship. Learn. Repeat.
