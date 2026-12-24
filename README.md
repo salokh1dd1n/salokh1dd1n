@@ -58,11 +58,11 @@ Explore my repositories to discover my projects, experiments, and technical work
 
 ## GitHub Activity
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=USERNAME&show_icons=true&theme=github&hide_border=true)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=salokh1dd1n&show_icons=true&theme=github&hide_border=true)
 
 ## Connect With Me
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/USERNAME)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/s-berdiyorov)
 
 ---
 
